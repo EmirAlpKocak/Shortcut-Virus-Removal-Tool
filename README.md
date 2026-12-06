@@ -40,7 +40,6 @@ Probably never used open source software in his life. I don't have any words to 
 
 <img width="709" height="164" alt="Screenshot 2026-10-18 190444" src="https://github.com/user-attachments/assets/7b68929f-ba85-413b-b5a6-5af79e95ce9f" />
 
-Run this tool on your C:\ drive and see what happens if you like to! It will destroy your whole system since it will delete shortcuts.
+Run this tool on your C:\ drive and see what happens if you like to! It will damage your system since it will delete shortcuts.
 
-The C:\ drive is hidden on purpose. If you want to clean your computer, it already does some cleaning automatically when you clean a USB drive.
-
+The C:\ drive is hidden on purpose. If you want to clean your computer, it already does common suspicious file cleaning automatically when you clean a USB drive.
